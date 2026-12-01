@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://belloiserealty.com"><img src="assets/hero.png" width="100%" alt="Belloise Realty. Clearwater Beach, since 1959. Find your home on Clearwater Beach: a family-owned brokerage for beachfront condos, waterfront homes and investment properties."></a>
+  <a href="https://belloiserealty.com"><img src="assets/hero-2003.png" width="100%" alt="Belloise Realty. Clearwater Beach. Family owned since 2003. Find your home on Clearwater Beach: a family-owned brokerage for beachfront condos, waterfront homes and investment properties."></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/areas.png" width="100%" alt="Where we work: Clearwater Beach, Sand Key, Island Estates, Belleair Beach and Indian Rocks Beach. Family owned since 1959.">
+  <img src="assets/areas-2003.png" width="100%" alt="Where we work: Clearwater Beach, Sand Key, Island Estates, Belleair Beach and Indian Rocks Beach. Family owned since 2003.">
 </p>
 
 ### Built in house
